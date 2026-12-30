@@ -1,0 +1,92 @@
+.list-checker-modal .list-checker-summary {
+	margin-bottom: var(--size-4-3);
+}
+
+.list-checker-group h3 {
+	margin-top: var(--size-4-4);
+}
+
+.list-checker-row {
+	padding: var(--size-4-3) 0;
+	border-top: 1px solid var(--background-modifier-border);
+}
+
+.list-checker-row-head {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-4-1) var(--size-4-3);
+	align-items: baseline;
+}
+
+.list-checker-code {
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-small);
+	word-break: break-all;
+}
+
+.list-checker-lines {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-4-1);
+	margin-top: var(--size-4-2);
+}
+
+.list-checker-quote {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-4-1) var(--size-4-2);
+	align-items: baseline;
+	padding: var(--size-4-1) var(--size-4-2);
+	border-left: 2px solid var(--background-modifier-border);
+	color: var(--text-muted);
+}
+
+.list-checker-muted,
+.list-checker-note {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+	word-break: break-word;
+}
+
+.list-checker-description {
+	margin-top: var(--size-4-2);
+}
+
+.list-checker-note {
+	margin-top: var(--size-4-1);
+}
+
+.list-checker-note:empty {
+	display: none;
+}
+
+.list-checker-done .list-checker-lines {
+	opacity: 0.5;
+}
+
+.list-checker-controls {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-4-2);
+	margin-top: var(--size-4-2);
+}
+
+.list-checker-more {
+	margin-top: var(--size-4-3);
+}
+
+.list-checker-status-bar {
+	cursor: pointer;
+}
+
+.list-checker-label {
+	flex: none;
+	min-width: 3.5em;
+	font-size: var(--font-ui-smaller);
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+
+.list-checker-after {
+	border-left-color: var(--color-green);
+}
