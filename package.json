@@ -1,6 +1,6 @@
 {
 	"name": "obsidian-list-checker",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Obsidian plugin that finds lines that look like list items but are not read as list items, numbered lists that are out of order and lists split in two by mixed bullet signs, and fixes them in place.",
 	"main": "main.js",
 	"type": "module",

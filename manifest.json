@@ -1,7 +1,7 @@
 {
 	"id": "list-checker",
 	"name": "List Checker",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"minAppVersion": "1.5.7",
 	"description": "Find lines that look like list items but aren't, like \"-Milk\" or a pasted bullet, numbered lists that are out of order and lists split in two, and fix them.",
 	"author": "Brian Zucker",

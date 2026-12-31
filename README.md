@@ -66,7 +66,7 @@ npm run build   # type-check and build main.js
 
 ## Releases
 
-Publishing a GitHub release tagged with the version in `manifest.json` (for example `1.0.0`) runs the Release workflow. It lints, tests and builds the plugin, attests build provenance for `main.js`, and attaches `main.js`, `manifest.json` and `styles.css` to the release. A draft release gets no files until it is published.
+Publishing a GitHub release tagged with the version in `manifest.json` (for example `1.0.0`) runs the Release workflow. It lints, tests and builds the plugin, attests build provenance for `main.js` and `styles.css`, and attaches `main.js`, `manifest.json` and `styles.css` to the release. A draft release gets no files until it is published.
 
 ## Support
 

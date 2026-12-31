@@ -1,5 +1,10 @@
 # List Checker: release notes and Obsidian submission
 
+## Release notes for 1.0.1 (paste into the release's description)
+
+- The plugin's settings now show up in Obsidian's settings search (Obsidian 1.13 and later). Older versions keep the same settings tab.
+- `styles.css` now has a build attestation, like `main.js`, so you can verify it was built from this repository.
+
 ## Release notes for 1.0.0 (paste into the release's description)
 
 First release.
